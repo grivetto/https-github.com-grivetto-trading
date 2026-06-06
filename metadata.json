@@ -1,0 +1,6 @@
+{
+  "name": "Stella Quantum Trading Terminal",
+  "description": "An advanced trading strategy visualizer, backtester, and algorithm optimizer for the Alpha-Omega Quant Fleet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
